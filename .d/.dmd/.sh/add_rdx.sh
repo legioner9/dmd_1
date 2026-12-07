@@ -387,6 +387,14 @@ fn_30790_9427() {
 		return 1
 	}
 
+	echo $rand >$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel/_d.d
+
+	. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/main.sh
+
+	if ! l_01_is_yes "DO? :: rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel"; then
+		rm -r $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel
+	fi
+
 	#-- {{002_body}}
 
 	#-- ~001_exit~
