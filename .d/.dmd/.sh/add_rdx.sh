@@ -388,6 +388,7 @@ fn_30790_9427() {
 	}
 
 	echo $rand >$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel/_d.d
+	date >$(eval "echo \$prnt1_dr_pth_fn_${rnd}")/nm.rdx.d/$rand.cel/_brn.d/dta.f
 
 	. $(eval "echo \$prnt1_dr_pth_fn_${rnd}")/main.sh
 
