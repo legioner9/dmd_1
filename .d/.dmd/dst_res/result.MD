@@ -59,129 +59,129 @@ Start Contents Menu
 
 <!-- STOC  --> 
 
- - <a href=#Sr21sANpJ3wyD2QfkhoGXNOXjOOgEe6D> # {0001.bash} {id7452} {0001.bash} {id10704} </a>
- 	- <a href=#L0uU5U65zT2EK4JoZhykO3slkmyKSp0Q> ## cat util {0001.cat} {id31204} </a>
- 		- <a href=#BiyCu4R5358fXwYqKJ759DIeJZJxVa05> ### deq3134fer3 {deq3134fer3.cel} {id783} </a>
- 			- <a href=#yIj4oPKlVXoVup8yvHvgBx8uBkIGVEJQ> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} </a>
- 				- <a href=#pC2NJGyLjidq0uY4Z9phdpODgKrQPx35> ##### {f.txt} {f.txt} {id28857} </a>
- 	- <a href=#qn9FxmHyXOHewKGqQkOwCoObV1xXmP3z> ## regexp man {0002.regexp_man} {id7550} </a>
- 		- <a href=#1zM1C4IUIAp5Zcw4cYVhK4CTTPQ3tfBD> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} </a>
- 			- <a href=#XCtTpM9XJeGZ1KqfOBQjQw6ZTl0Nf1nH> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} </a>
- 				- <a href=#Teyssp1CLeR3smEGkB7AZZeGPMNdronQ> ##### {f.txt} {f.txt} {id3592} </a>
- 		- <a href=#RZuBHfo70HUfkCgOJoSThCbTF3JpPGRr> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} </a>
- 			- <a href=#sQeCPSZwogDvV8bGDarWuBZhHq9StWrA> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} </a>
- 				- <a href=#mPGxmpc1vlveQiJu9nQ40WhodguyhXq8> ##### {f.txt} {f.txt} {id9390} </a>
- - <a href=#fsgWHxAlzMDzrEIpagOnuERHgcGDoJvh> # {0002.stm_mkt} {id7138} {0002.stm_mkt} {id13242} </a>
- 	- <a href=#SfDUOh61ZJYJNtDSfb2xqeU32gZTTSp5> ## about RTOS {0001.RTOS} {id22001} </a>
- 		- <a href=#W6nKUMfmW9AB3ymt5uqTr1pTE86DzWrC> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} </a>
- 			- <a href=#iX9y3xXWsyJCGI3zz8s61uZs1wNRsZ75> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} </a>
- 				- <a href=#HGinFQd0wQeCv178ECtpyOjz9SVTwXU9> ##### {f.txt} {f.txt} {id8851} </a>
- 		- <a href=#U9tKEMmSXcvee4x0SexXW3aaPyJVwN2M> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} </a>
- 			- <a href=#H661l35tuP1fC69A6m1KkJMAq75dts92> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} </a>
- 				- <a href=#3aPAZX3V1azbWQw00bWhHiSBDzkJsxCc> ##### {f.txt} {f.txt} {id6502} </a>
- 	- <a href=#A6MCtzIVuzeDkkG9IbhAZfylz47dkXoX> ## about stm32 {0002.stm32} {id9955} </a>
- 		- <a href=#517bmcdJTtmiQkEwNnqgIQ35jUaO4zIG> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} </a>
- 			- <a href=#N2c6rJpauBSUGcrTOaro8H4hXnEeRmMV> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} </a>
- 				- <a href=#PXzJoC9nP48rpgyFH1R9n171TUDreCB4> ##### {f.txt} {f.txt} {id29700} </a>
+ - <a href=#vScVLl1JMnUFZSM9EK1eFsmB8dMnhsyU> # {0001.bash} {id31285} {0001.bash} {id24810} </a>
+ 	- <a href=#HGyc4Irws189snSs4gekU3Pt2PT5TxA4> ## cat util {0001.cat} {id7497} </a>
+ 		- <a href=#OUmemRlx3YQrXbjwEZVF8SeRH7OqpmJO> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} {deq3134fer3.cel} {id14277} </a>
+ 			- <a href=#VUPWjTMdhvIsUYu0oF5iuA8wv1hc5Gk8> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} {grot.d} {id20948} </a>
+ 				- <a href=#nfoJ0RqCjwFEpiddnP2JsA7dNVzJyq2T> ##### {f.txt} {f.txt} {id19878} </a>
+ 	- <a href=#sDi4k6jLpuYVWB9GTkQ6K3yyby68ngAs> ## regexp man {0002.regexp_man} {id18024} </a>
+ 		- <a href=#vRpN4MsYQN1zdkHvGYiQNgSgs5jWjrfH> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} {vfdb3155555.cel} {id6528} </a>
+ 			- <a href=#8lDJNEKDsowKnPek4re2OrbWm1rQnnQx> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} {grot.d} {id11683} </a>
+ 				- <a href=#1lqzQ8CPA565B0cTC8cGhgQXBQIL9aG3> ##### {f.txt} {f.txt} {id22906} </a>
+ 		- <a href=#7L9KdlGHP74hierA3IWiVc46Zhk9iDZX> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} {vfdb3177777.cel} {id5460} </a>
+ 			- <a href=#wuKEIVhygM8iSwq8UpHS4auBOSsCvYOF> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} {grot.d} {id25438} </a>
+ 				- <a href=#xEYttdM2ronYgOKWvlnjFVIbMoO7rY2z> ##### {f.txt} {f.txt} {id12164} </a>
+ - <a href=#u29LEFkoiA70hkbKQFOUqGGhtl3UcKCQ> # {0002.stm_mkt} {id14962} {0002.stm_mkt} {id26656} </a>
+ 	- <a href=#jfjvIxHJGvD4OBrXCS5KaS24HeWnt2Tg> ## about RTOS {0001.RTOS} {id2577} </a>
+ 		- <a href=#WMkCoQzYR29OdHCylj3zTrLxPp1zEkyw> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} {vfdb3155555.cel} {id6528} {vfdb3155555.cel} {id18667} </a>
+ 			- <a href=#9mMONb71hWZwRfgpfcqBRNIZ4yH3pRGr> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} {grot.d} {id11683} {grot.d} {id14841} </a>
+ 				- <a href=#TkkXGSOl87MT8aXKjlYOz9M7F8VHoMCw> ##### {f.txt} {f.txt} {id27824} </a>
+ 		- <a href=#Ly84sE3S7vN71QEBjUg2D9fZhRIfhLaz> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} {vfdb3177777.cel} {id5460} {vfdb3177777.cel} {id378} </a>
+ 			- <a href=#BwVf6UJzlIUE7FBbue3HN53FqEaQYKit> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} {grot.d} {id25438} {grot.d} {id26978} </a>
+ 				- <a href=#sesALrRoE4o21TuHSPXeyhkaqHd2pGvG> ##### {f.txt} {f.txt} {id24420} </a>
+ 	- <a href=#RvFyYKLxAL7kzpkCvce5F08ZSRIrVQ4B> ## about stm32 {0002.stm32} {id2499} </a>
+ 		- <a href=#Okt4wl3DuFlceduLOfUu28GYXYPiHc75> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} {deq3134fer3.cel} {id14277} {deq3134fer3.cel} {id16948} </a>
+ 			- <a href=#FY3PPuhLoYuqK9XDWlhvpUIkq9dXm8Sr> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} {grot.d} {id20948} {grot.d} {id21204} </a>
+ 				- <a href=#ghyFKSCrtUjtun8UbyJyo91ZOdWPTiYa> ##### {f.txt} {f.txt} {id4184} </a>
 <!-- ETOC  -->
 
-<a id="Sr21sANpJ3wyD2QfkhoGXNOXjOOgEe6D"></a>
-# <!-- { --> # {0001.bash} {id7452} {0001.bash} {id10704} <!-- } --> <- dr:: [0001.bash](../res.arb.d/0001.bash) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash --> 
+<a id="vScVLl1JMnUFZSM9EK1eFsmB8dMnhsyU"></a>
+# <!-- { --> # {0001.bash} {id31285} {0001.bash} {id24810} <!-- } --> <- dr:: [0001.bash](../res.arb.d/0001.bash) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash --> 
 
-<a id="L0uU5U65zT2EK4JoZhykO3slkmyKSp0Q"></a>
-## <!-- { --> ## cat util {0001.cat} {id31204} <!-- } --> <- dr:: [0001.cat](../res.arb.d/0001.bash/0001.cat) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash/0001.cat --> 
+<a id="HGyc4Irws189snSs4gekU3Pt2PT5TxA4"></a>
+## <!-- { --> ## cat util {0001.cat} {id7497} <!-- } --> <- dr:: [0001.cat](../res.arb.d/0001.bash/0001.cat) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash/0001.cat --> 
 
-<a id="BiyCu4R5358fXwYqKJ759DIeJZJxVa05"></a>
-### <!-- { --> ### deq3134fer3 {deq3134fer3.cel} {id783} <!-- } --> <- dr:: [deq3134fer3.cel](../nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel --> 
+<a id="OUmemRlx3YQrXbjwEZVF8SeRH7OqpmJO"></a>
+### <!-- { --> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} {deq3134fer3.cel} {id14277} <!-- } --> <- dr:: [deq3134fer3.cel](../nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel --> 
 
-<a id="yIj4oPKlVXoVup8yvHvgBx8uBkIGVEJQ"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+<a id="VUPWjTMdhvIsUYu0oF5iuA8wv1hc5Gk8"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} {grot.d} {id20948} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d --> 
 
-<a id="pC2NJGyLjidq0uY4Z9phdpODgKrQPx35"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id28857} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
-
-```txt
-cnt of f.txt
-```
-
-<a id="qn9FxmHyXOHewKGqQkOwCoObV1xXmP3z"></a>
-## <!-- { --> ## regexp man {0002.regexp_man} {id7550} <!-- } --> <- dr:: [0002.regexp_man](../res.arb.d/0001.bash/0002.regexp_man) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash/0002.regexp_man --> 
-
-<a id="1zM1C4IUIAp5Zcw4cYVhK4CTTPQ3tfBD"></a>
-### <!-- { --> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} <!-- } --> <- dr:: [vfdb3155555.cel](../nm.rdx.d/vfdb3155555.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel --> 
-
-<a id="XCtTpM9XJeGZ1KqfOBQjQw6ZTl0Nf1nH"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3155555.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d --> 
-
-<a id="Teyssp1CLeR3smEGkB7AZZeGPMNdronQ"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id3592} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3155555.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d/f.txt -->
+<a id="nfoJ0RqCjwFEpiddnP2JsA7dNVzJyq2T"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id19878} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="RZuBHfo70HUfkCgOJoSThCbTF3JpPGRr"></a>
-### <!-- { --> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} <!-- } --> <- dr:: [vfdb3177777.cel](../nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel --> 
+<a id="sDi4k6jLpuYVWB9GTkQ6K3yyby68ngAs"></a>
+## <!-- { --> ## regexp man {0002.regexp_man} {id18024} <!-- } --> <- dr:: [0002.regexp_man](../res.arb.d/0001.bash/0002.regexp_man) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0001.bash/0002.regexp_man --> 
 
-<a id="sQeCPSZwogDvV8bGDarWuBZhHq9StWrA"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d --> 
+<a id="vRpN4MsYQN1zdkHvGYiQNgSgs5jWjrfH"></a>
+### <!-- { --> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} {vfdb3155555.cel} {id6528} <!-- } --> <- dr:: [vfdb3155555.cel](../nm.rdx.d/vfdb3155555.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel --> 
 
-<a id="mPGxmpc1vlveQiJu9nQ40WhodguyhXq8"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id9390} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
+<a id="8lDJNEKDsowKnPek4re2OrbWm1rQnnQx"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} {grot.d} {id11683} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3155555.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d --> 
 
-```txt
-cnt of f.txt
-```
-
-<a id="fsgWHxAlzMDzrEIpagOnuERHgcGDoJvh"></a>
-# <!-- { --> # {0002.stm_mkt} {id7138} {0002.stm_mkt} {id13242} <!-- } --> <- dr:: [0002.stm_mkt](../res.arb.d/0002.stm_mkt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt --> 
-
-<a id="SfDUOh61ZJYJNtDSfb2xqeU32gZTTSp5"></a>
-## <!-- { --> ## about RTOS {0001.RTOS} {id22001} <!-- } --> <- dr:: [0001.RTOS](../res.arb.d/0002.stm_mkt/0001.RTOS) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt/0001.RTOS --> 
-
-<a id="1zM1C4IUIAp5Zcw4cYVhK4CTTPQ3tfBD"></a>
-<a id="W6nKUMfmW9AB3ymt5uqTr1pTE86DzWrC"></a>
-### <!-- { --> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} <!-- } --> <- dr:: [vfdb3155555.cel](../nm.rdx.d/vfdb3155555.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel --> 
-
-<a id="XCtTpM9XJeGZ1KqfOBQjQw6ZTl0Nf1nH"></a>
-<a id="iX9y3xXWsyJCGI3zz8s61uZs1wNRsZ75"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3155555.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d --> 
-
-<a id="HGinFQd0wQeCv178ECtpyOjz9SVTwXU9"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id8851} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3155555.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d/f.txt -->
+<a id="1lqzQ8CPA565B0cTC8cGhgQXBQIL9aG3"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id22906} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3155555.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="RZuBHfo70HUfkCgOJoSThCbTF3JpPGRr"></a>
-<a id="U9tKEMmSXcvee4x0SexXW3aaPyJVwN2M"></a>
-### <!-- { --> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} <!-- } --> <- dr:: [vfdb3177777.cel](../nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel --> 
+<a id="7L9KdlGHP74hierA3IWiVc46Zhk9iDZX"></a>
+### <!-- { --> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} {vfdb3177777.cel} {id5460} <!-- } --> <- dr:: [vfdb3177777.cel](../nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel --> 
 
-<a id="sQeCPSZwogDvV8bGDarWuBZhHq9StWrA"></a>
-<a id="H661l35tuP1fC69A6m1KkJMAq75dts92"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d --> 
+<a id="wuKEIVhygM8iSwq8UpHS4auBOSsCvYOF"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} {grot.d} {id25438} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d --> 
 
-<a id="3aPAZX3V1azbWQw00bWhHiSBDzkJsxCc"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id6502} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
+<a id="xEYttdM2ronYgOKWvlnjFVIbMoO7rY2z"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id12164} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt
 ```
 
-<a id="A6MCtzIVuzeDkkG9IbhAZfylz47dkXoX"></a>
-## <!-- { --> ## about stm32 {0002.stm32} {id9955} <!-- } --> <- dr:: [0002.stm32](../res.arb.d/0002.stm_mkt/0002.stm32) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt/0002.stm32 --> 
+<a id="u29LEFkoiA70hkbKQFOUqGGhtl3UcKCQ"></a>
+# <!-- { --> # {0002.stm_mkt} {id14962} {0002.stm_mkt} {id26656} <!-- } --> <- dr:: [0002.stm_mkt](../res.arb.d/0002.stm_mkt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt --> 
 
-<a id="BiyCu4R5358fXwYqKJ759DIeJZJxVa05"></a>
-<a id="517bmcdJTtmiQkEwNnqgIQ35jUaO4zIG"></a>
-### <!-- { --> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} <!-- } --> <- dr:: [deq3134fer3.cel](../nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel --> 
+<a id="jfjvIxHJGvD4OBrXCS5KaS24HeWnt2Tg"></a>
+## <!-- { --> ## about RTOS {0001.RTOS} {id2577} <!-- } --> <- dr:: [0001.RTOS](../res.arb.d/0002.stm_mkt/0001.RTOS) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt/0001.RTOS --> 
 
-<a id="yIj4oPKlVXoVup8yvHvgBx8uBkIGVEJQ"></a>
-<a id="N2c6rJpauBSUGcrTOaro8H4hXnEeRmMV"></a>
-#### <!-- { --> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+<a id="vRpN4MsYQN1zdkHvGYiQNgSgs5jWjrfH"></a>
+<a id="WMkCoQzYR29OdHCylj3zTrLxPp1zEkyw"></a>
+### <!-- { --> ### vfdb3155555 {vfdb3155555.cel} {id4283} {vfdb3155555.cel} {id28007} {vfdb3155555.cel} {id25877} {vfdb3155555.cel} {id11860} {vfdb3155555.cel} {id28943} {vfdb3155555.cel} {id17487} {vfdb3155555.cel} {id6528} {vfdb3155555.cel} {id18667} <!-- } --> <- dr:: [vfdb3155555.cel](../nm.rdx.d/vfdb3155555.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel --> 
 
-<a id="PXzJoC9nP48rpgyFH1R9n171TUDreCB4"></a>
-#####  <!-- { --> ##### {f.txt} {f.txt} {id29700} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
+<a id="8lDJNEKDsowKnPek4re2OrbWm1rQnnQx"></a>
+<a id="9mMONb71hWZwRfgpfcqBRNIZ4yH3pRGr"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id14131} {grot.d} {id29323} {grot.d} {id5061} {grot.d} {id13770} {grot.d} {id3560} {grot.d} {id30863} {grot.d} {id11683} {grot.d} {id14841} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3155555.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d --> 
+
+<a id="TkkXGSOl87MT8aXKjlYOz9M7F8VHoMCw"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id27824} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3155555.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3155555.cel/grot.d/f.txt -->
+
+```txt
+cnt of f.txt
+```
+
+<a id="7L9KdlGHP74hierA3IWiVc46Zhk9iDZX"></a>
+<a id="Ly84sE3S7vN71QEBjUg2D9fZhRIfhLaz"></a>
+### <!-- { --> ### vfdb3177777 {vfdb3177777.cel} {id15267} {vfdb3177777.cel} {id15523} {vfdb3177777.cel} {id8372} {vfdb3177777.cel} {id12609} {vfdb3177777.cel} {id25535} {vfdb3177777.cel} {id30706} {vfdb3177777.cel} {id5460} {vfdb3177777.cel} {id378} <!-- } --> <- dr:: [vfdb3177777.cel](../nm.rdx.d/vfdb3177777.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel --> 
+
+<a id="wuKEIVhygM8iSwq8UpHS4auBOSsCvYOF"></a>
+<a id="BwVf6UJzlIUE7FBbue3HN53FqEaQYKit"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id16419} {grot.d} {id6739} {grot.d} {id32196} {grot.d} {id21413} {grot.d} {id31359} {grot.d} {id7137} {grot.d} {id25438} {grot.d} {id26978} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/vfdb3177777.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d --> 
+
+<a id="sesALrRoE4o21TuHSPXeyhkaqHd2pGvG"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id24420} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/vfdb3177777.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/vfdb3177777.cel/grot.d/f.txt -->
+
+```txt
+cnt of f.txt
+```
+
+<a id="RvFyYKLxAL7kzpkCvce5F08ZSRIrVQ4B"></a>
+## <!-- { --> ## about stm32 {0002.stm32} {id2499} <!-- } --> <- dr:: [0002.stm32](../res.arb.d/0002.stm_mkt/0002.stm32) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d/0002.stm_mkt/0002.stm32 --> 
+
+<a id="OUmemRlx3YQrXbjwEZVF8SeRH7OqpmJO"></a>
+<a id="Okt4wl3DuFlceduLOfUu28GYXYPiHc75"></a>
+### <!-- { --> ### deq3134fer3 {deq3134fer3.cel} {id783} {deq3134fer3.cel} {id13945} {deq3134fer3.cel} {id14277} {deq3134fer3.cel} {id16948} <!-- } --> <- dr:: [deq3134fer3.cel](../nm.rdx.d/deq3134fer3.cel) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel --> 
+
+<a id="VUPWjTMdhvIsUYu0oF5iuA8wv1hc5Gk8"></a>
+<a id="FY3PPuhLoYuqK9XDWlhvpUIkq9dXm8Sr"></a>
+#### <!-- { --> #### that grot.d {grot.d} {id700} {grot.d} {id689} {grot.d} {id8971} {grot.d} {id17954} {grot.d} {id7767} {grot.d} {id6259} {grot.d} {id20948} {grot.d} {id21204} <!-- } --> <- dr:: [grot.d](../nm.rdx.d/deq3134fer3.cel/grot.d) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d --> 
+
+<a id="ghyFKSCrtUjtun8UbyJyo91ZOdWPTiYa"></a>
+#####  <!-- { --> ##### {f.txt} {f.txt} {id4184} <!-- } --> <- fl:: [f.txt](../nm.rdx.d/deq3134fer3.cel/grot.d/f.txt) <!-- file://${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d/deq3134fer3.cel/grot.d/f.txt -->
 
 ```txt
 cnt of f.txt

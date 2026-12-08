@@ -38,3 +38,7 @@ fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.d
 fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
 # Вт 08 дек 2026 08:14:31 +07
 fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 10:21:23 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 10:21:30 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD

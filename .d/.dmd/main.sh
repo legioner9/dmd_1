@@ -368,7 +368,7 @@ fn_9217_11074() {
 	# from:: ~/fns_bsh/.d/.p.ax/.dom/.dom.tml.d/001.dom.tml.d/001_body.tml
 	l_00_echo_code "001_body :: <${FUNCNAME[0]}>"
 	local tag_fltr=
-	fns_bsh_002_rdx2md_1 \
+	fns_bsh_002_rdx2md_c \
 		$(eval "echo \$dr_pth_fn_${rnd}")/nm.rdx.d \
 		$(eval "echo \$dr_pth_fn_${rnd}")/lqt.lst.d \
 		$(eval "echo \$dr_pth_fn_${rnd}")/res.arb.d \
