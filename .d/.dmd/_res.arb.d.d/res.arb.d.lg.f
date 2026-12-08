@@ -42,3 +42,31 @@ fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.d
 fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
 # Вт 08 дек 2026 10:21:30 +07
 fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 10:57:54 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 10:58:11 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 10:59:13 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 12:50:10 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 12:50:17 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 12:50:22 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 12:50:59 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 12:51:04 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 13:17:00 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 13:17:05 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 17:01:42 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 17:01:48 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Вт 08 дек 2026 17:02:35 +07
+fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
+# Вт 08 дек 2026 17:02:44 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD

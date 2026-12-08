@@ -1,1 +1,1 @@
-{0002.stm_mkt} {id14962} {0002.stm_mkt} {id26656}
+0002.stm_mkt {0002.stm_mkt} {id1022}
