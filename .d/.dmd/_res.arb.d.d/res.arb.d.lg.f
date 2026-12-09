@@ -74,3 +74,5 @@ fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.d
 fns_bsh_002_rdx2arb ${HOME}/rpo/dmd_1/.d/.dmd/nm.rdx.d ${HOME}/rpo/dmd_1/.d/.dmd/lqt.lst.d ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d
 # Ср 09 дек 2026 00:35:45 +07
 fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/dst_res/result.MD
+# Ср 09 дек 2026 11:17:47 +07
+fns_bsh_002_arb2md_1 ${HOME}/rpo/dmd_1/.d/.dmd/res.arb.d ${HOME}/rpo/dmd_1/.d/.dmd/result.MD
